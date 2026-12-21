@@ -29,6 +29,10 @@
           <div class="repair-image"><div class="repair-visual"><img src="repair-before-t2.jpg" alt="Stone chip before repair"><img src="repair-after-t2.jpg" alt="Same windscreen after repair"></div><div class="repair-label before">BEFORE<span>Stone chip</span></div><div class="repair-label after">AFTER<span>Professional repair</span></div></div>
           <div class="repair-copy"><p class="eyebrow">THE RESULT</p><h2>Clearer appearance. Careful workmanship.</h2><p>For suitable damage, a professional resin repair can improve the appearance of a stone chip and help stabilise the damaged area.</p><p class="repair-note">Photos show an actual Osaka Windscreen repair. Every windscreen is assessed individually. Repair results and suitability vary depending on the chip type, size, depth and location.</p><a class="button primary" href="https://wa.me/60103209929?text=Hi%2C+I%27d+like+to+check+if+my+windscreen+chip+can+be+repaired.">Check My Windscreen Repair</a></div>
         </div>
+        <div class="repair-result" style="margin-top:20px">
+          <div class="repair-image"><div class="repair-visual"><img src="repair-before-j7.jpg" alt="Stone chip and cracks before repair" loading="lazy"><img src="repair-after-j7.jpg" alt="Windscreen after repair of the stone chip" loading="lazy"></div><div class="repair-label before">BEFORE<span>Stone chip</span></div><div class="repair-label after">AFTER<span>Professional repair</span></div></div>
+          <div class="repair-copy"><p class="eyebrow">ANOTHER REPAIR</p><h2>Another example of our work.</h2><p>These photographs show a real windscreen before and after repair by Osaka Windscreen.</p><p class="repair-note">Each chip is assessed individually; repair suitability and appearance vary.</p><a class="button primary" href="https://wa.me/60103209929?text=Hi%2C+I%27d+like+to+check+if+my+windscreen+chip+can+be+repaired.">Ask About Your Windscreen</a></div>
+        </div>
       </div>
     </section>
   `);
