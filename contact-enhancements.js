@@ -40,11 +40,11 @@
       social.appendChild(link);
       const facebook = document.createElement('a');
       facebook.className = 'facebook-follow-link';
-      facebook.href = 'https://www.facebook.com/osakawindscreen';
+      facebook.href = 'https://www.facebook.com/osakawindcsreen';
       facebook.target = '_blank';
       facebook.rel = 'noopener noreferrer';
       facebook.setAttribute('aria-label', 'Osaka Windscreen on Facebook');
-      facebook.innerHTML = '<span class="facebook-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V4a23 23 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3V10H7.5v3h2.6v8z"/></svg></span><span>facebook.com/osakawindscreen</span>';
+      facebook.innerHTML = '<span class="facebook-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V4a23 23 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3V10H7.5v3h2.6v8z"/></svg></span><span>facebook.com/osakawindcsreen</span>';
       social.appendChild(facebook);
     }
 
