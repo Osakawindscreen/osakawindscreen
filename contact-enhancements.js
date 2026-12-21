@@ -11,7 +11,7 @@
       .tiktok-follow-link .tiktok-logo{width:68px;height:68px;flex:0 0 auto;margin:0 auto;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px rgba(0,0,0,.28);transition:transform .25s ease,box-shadow .25s ease;overflow:hidden}
       .tiktok-follow-link .tiktok-logo svg{width:43px;height:43px;display:block}
       .tiktok-follow-link .tiktok-handle{display:block;width:100%;text-align:center}
-      .facebook-follow-link{display:flex!important;width:100%;flex-direction:column;align-items:center;gap:7px;margin:28px 0!important;color:#fff!important;font-size:16px!important;font-weight:800!important;text-align:center;overflow-wrap:anywhere}
+      .social .facebook-follow-link{display:flex!important;width:100%;flex-direction:column;align-items:center;gap:7px;margin:28px 0!important;color:#fff!important;font-size:16px!important;font-weight:800!important;text-align:center;overflow-wrap:anywhere}
       .facebook-follow-link .facebook-logo{width:68px;height:68px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:#fff;color:#1877f2;box-shadow:0 10px 25px rgba(0,0,0,.28)}
       .facebook-follow-link .facebook-logo svg{width:43px;height:43px;display:block}
       @media(max-width:600px){.facebook-follow-link .facebook-logo{width:62px;height:62px}.facebook-follow-link .facebook-logo svg{width:39px;height:39px}}
