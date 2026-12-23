@@ -15,6 +15,10 @@
       .facebook-follow-link .facebook-logo{width:68px;height:68px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:#fff;color:#1877f2;box-shadow:0 10px 25px rgba(0,0,0,.28)}
       .facebook-follow-link .facebook-logo svg{width:43px;height:43px;display:block}
       @media(max-width:600px){.facebook-follow-link .facebook-logo{width:62px;height:62px}.facebook-follow-link .facebook-logo svg{width:39px;height:39px}}
+      .social .instagram-follow-link{display:flex!important;width:100%;flex-direction:column;align-items:center;gap:7px;margin:28px 0!important;color:#fff!important;font-size:16px!important;font-weight:800!important;text-align:center;overflow-wrap:anywhere}
+      .instagram-follow-link .instagram-logo{width:68px;height:68px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:#fff;color:#c13584;box-shadow:0 10px 25px rgba(0,0,0,.28)}
+      .instagram-follow-link .instagram-logo svg{width:43px;height:43px;display:block}
+      @media(max-width:600px){.instagram-follow-link .instagram-logo{width:62px;height:62px}.instagram-follow-link .instagram-logo svg{width:39px;height:39px}}
       .tiktok-follow-link:hover .tiktok-logo{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 30px rgba(0,0,0,.4)}
       @media(max-width:600px){.contact-item.email-contact .email-logo{font-size:26px}.tiktok-follow-link .tiktok-logo{width:62px;height:62px}.tiktok-follow-link .tiktok-logo svg{width:39px;height:39px}}
     `;
@@ -46,6 +50,14 @@
       facebook.setAttribute('aria-label', 'Osaka Windscreen on Facebook');
       facebook.innerHTML = '<span class="facebook-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V4a23 23 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3V10H7.5v3h2.6v8z"/></svg></span><span>facebook.com/osakawindcsreen</span>';
       social.appendChild(facebook);
+      const instagram = document.createElement('a');
+      instagram.className = 'instagram-follow-link';
+      instagram.href = 'https://www.instagram.com/osaka_windscreen/';
+      instagram.target = '_blank';
+      instagram.rel = 'noopener noreferrer';
+      instagram.setAttribute('aria-label', 'Osaka Windscreen on Instagram');
+      instagram.innerHTML = '<span class="instagram-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span><span>@osaka_windscreen</span>';
+      social.appendChild(instagram);
     }
 
     const googleMapsDirect = 'https://goo.gl/maps/SvesNAt1qWMs38aP7';
