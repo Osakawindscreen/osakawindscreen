@@ -2,3 +2,5 @@
 
 /* Clearer full-website navigation */
 .site-header nav a,.header-call,.menu-button{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-weight:800;letter-spacing:.3px}.site-header nav a{font-size:15px}.header-call{font-size:14px}@media(max-width:850px){.site-header nav a{font-size:14px}.menu-button{font-size:14px}}
+
+@media (prefers-reduced-motion: no-preference){.floating-chat{animation:osaka-whatsapp-pulse 2.8s ease-in-out infinite}@keyframes osaka-whatsapp-pulse{0%,60%,100%{transform:scale(1);box-shadow:0 6px 20px #0004}75%{transform:scale(1.06);box-shadow:0 6px 20px #0004,0 0 0 9px rgba(37,211,102,.22)}90%{transform:scale(1);box-shadow:0 6px 20px #0004,0 0 0 14px rgba(37,211,102,0)}}}
